@@ -1,0 +1,1 @@
+var s="var s={0}{1}{0};s=string.Format(s,(char)34,s);Console.Write(s+{0}//{0}+string.Concat(s.Reverse()));";s=string.Format(s,(char)34,s);Console.Write(s+"//"+string.Concat(s.Reverse()));//;)))(esreveR.s(tacnoC.gnirts+"//"+s(etirW.elosnoC;)s,43)rahc(,s(tamroF.gnirts=s;";)))(esreveR.s(tacnoC.gnirts+}0{//}0{+s(etirW.elosnoC;)s,43)rahc(,s(tamroF.gnirts=s;}0{}1{}0{=s rav"=s rav
